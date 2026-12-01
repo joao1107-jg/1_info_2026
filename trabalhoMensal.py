@@ -1,5 +1,5 @@
 usuarios = [
-    {"nome": "Administrador", "login": "admin", "senha": "123"}
+    {"nome": "Administrador", "login": "admin", "senha": "1234"}
 ]
 logado = False
 usuario_logado = ""
